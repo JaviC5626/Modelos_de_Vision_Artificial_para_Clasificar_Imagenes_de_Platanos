@@ -1,0 +1,2 @@
+Para los modelos de YOLO y ViT se requiere otra estructura de carpetas, separando las imágenes para entrenamiento y para validación previamente.
+Para ello puede crear la carpeta y añadir las imágenes a mano, o bien usar el código que se incluye aquí para crear una nueva carpeta que copia las imágenes de su carpeta original, y las ordena aleatoriamente con la estructura requerida.

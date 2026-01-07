@@ -1,0 +1,2 @@
+Debido a que los modelos de machine learning no pueden trabajar con las imágenes directamente, se proponen dos alternativas para trabajar el dataset.
+Por un lado crear un archivo flattening.csv que contenga cada pixel de la imagen en los tres canales de color; y por otro lado crear un archivo featuring.csv que contenga diferentes características de cada imagen

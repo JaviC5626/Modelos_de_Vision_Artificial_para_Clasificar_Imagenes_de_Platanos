@@ -1,0 +1,5 @@
+Para trabajar con los siguientes modelos, se necesita tener las imágenes en una carpeta que contenga tres subcarpetas (una por cada clase); además los modelos trabajan con imágenes de 100x100, por lo que también se provee un código para redimensionar sus imágenes.
+
+Para el proceso de redimensión es necesario tener dos carpetas con tres subcarpetas cada una, en la primera carpeta se suben las imágenes normales, y el código transformara esas imágenes a 100x100 pasándolas a la otra carpeta (ordenadas igualmente en subcarpetas por clase).
+
+Tener en cuenta que el proceso eliminara las imágenes originales.
